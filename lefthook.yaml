@@ -14,6 +14,8 @@ pre-commit:
     - name: format
       glob: '*.{js,cjs,mjs,jsx,ts,tsx,mts,cts,astro,json,jsonc,yml,yaml,md}'
       run: pnpm run format:check
+    - name: harness
+      run: pnpm run harness:check
 
 pre-push:
   parallel: false

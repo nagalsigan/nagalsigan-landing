@@ -20,9 +20,11 @@
     "lint:fix": "eslint . --fix",
     "format": "prettier --write .",
     "format:check": "prettier --check .",
-    "check": "pnpm type:check && pnpm lint && pnpm format:check && pnpm build",
+    "check": "pnpm type:check && pnpm lint && pnpm format:check && pnpm build && pnpm harness:check",
     "clean": "rm -rf dist .astro",
-    "prepare": "lefthook install"
+    "harness:sync": "node .agents/scripts/agents-sync.mjs",
+    "harness:check": "node .agents/scripts/agents-sync.mjs --check",
+    "prepare": "lefthook install && pnpm harness:sync"
   },
   "dependencies": {
     "astro": "^7.5.3"
