@@ -1,0 +1,17 @@
+name: 제안
+description: 소개 페이지에 더할 내용이나 지금 모습을 바꾸자는 제안
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: 어떤 불편이 있나
+      description: 페이지의 어디에서 무엇이 불편하거나 모자란지 적는다
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: 어떻게 바뀌면 좋겠나
+    validations:
+      required: true

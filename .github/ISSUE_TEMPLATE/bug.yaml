@@ -1,0 +1,43 @@
+name: 버그 제보
+description: 소개 페이지가 기대와 다르게 보이거나 동작한다
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: 무엇이 일어났나
+      description: 화면에 보인 것을 그대로 적는다
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: 무엇을 기대했나
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 다시 일으키는 순서
+      placeholder: |
+        1. 소개 페이지를 연다
+        2. 창의 폭을 360px로 줄인다
+    validations:
+      required: true
+  - type: input
+    id: browser
+    attributes:
+      label: 브라우저와 OS
+      placeholder: Safari 26, macOS 26
+    validations:
+      required: true
+  - type: input
+    id: viewport
+    attributes:
+      label: 화면 폭
+      description: 배치가 어긋났으면 그때 창의 폭을 적는다. 휴대폰이면 기기 이름을 적는다
+      placeholder: 390px, iPhone 17
+  - type: textarea
+    id: extra
+    attributes:
+      label: 화면 캡처와 콘솔 로그
