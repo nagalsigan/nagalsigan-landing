@@ -1,0 +1,16 @@
+printWidth: 120
+tabWidth: 2
+useTabs: false
+singleQuote: true
+semi: true
+bracketSpacing: true
+arrowParens: always
+trailingComma: none
+jsxSingleQuote: false
+bracketSameLine: false
+plugins:
+  - prettier-plugin-astro
+overrides:
+  - files: '*.astro'
+    options:
+      parser: astro

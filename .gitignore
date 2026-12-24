@@ -1,0 +1,40 @@
+# Node.js & pnpm
+node_modules/
+pnpm-debug.log*
+npm-debug.*
+.pnpm-store/
+
+# 비밀값
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+credentials*
+
+# 로컬에만 두는 파일
+*.local
+*.local.md
+*.local.json
+
+# 빌드와 검사가 만드는 것
+dist/
+.astro/
+*.tsbuildinfo
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+*.swp
+*.swo
+
+# AI 도구
+_workspace
+.playwright-mcp
+.serena
+.superpowers

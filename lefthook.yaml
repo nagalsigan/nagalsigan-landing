@@ -1,0 +1,24 @@
+prepare-commit-msg:
+  jobs:
+    - name: template
+      run: node scripts/commit-msg.js {1}
+
+pre-commit:
+  parallel: true
+  skip:
+    - rebase
+  jobs:
+    - name: lint
+      glob: '*.{js,cjs,mjs,jsx,ts,tsx,mts,cts,astro}'
+      run: pnpm run lint
+    - name: format
+      glob: '*.{js,cjs,mjs,jsx,ts,tsx,mts,cts,astro,json,jsonc,yml,yaml,md}'
+      run: pnpm run format:check
+
+pre-push:
+  parallel: false
+  jobs:
+    - name: typecheck
+      run: pnpm run type:check
+    - name: build
+      run: pnpm run build

@@ -1,0 +1,10 @@
+# 의존성
+node_modules
+.pnpm-store
+
+# 만들어지는 것
+.astro
+dist
+
+# 락 파일
+pnpm-lock.yaml
