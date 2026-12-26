@@ -1,0 +1,99 @@
+---
+import Clock from '../assets/illustrations/clock-with-hands.svg';
+import Flag from '../assets/illustrations/flag-on-brand.svg';
+import MascotCheer from '../assets/mascot/cheer.svg';
+import ProgressTrack from './ProgressTrack.astro';
+---
+
+<section class="container arrival" aria-labelledby="arrival-title">
+  <div class="band">
+    <div class="clock" aria-hidden="true">
+      <Clock />
+    </div>
+    <p class="overline" lang="en">
+      LEAVE ON TIME
+    </p>
+    <h2 id="arrival-title">출퇴근길, 버튼 하나</h2>
+    <div class="progress" aria-hidden="true">
+      <div class="mascot">
+        <MascotCheer />
+      </div>
+      <div class="flag">
+        <Flag />
+      </div>
+      <ProgressTrack segments={3} filled={3} />
+    </div>
+  </div>
+</section>
+
+<style>
+  .arrival {
+    padding-top: var(--section-space);
+  }
+
+  .band {
+    --band-padding: 24px;
+
+    position: relative;
+    min-height: 280px;
+    padding: var(--band-padding);
+    padding-bottom: 150px;
+    overflow: hidden;
+    border-radius: 28px;
+    background: var(--color-brand);
+  }
+
+  .clock {
+    position: absolute;
+    top: -12px;
+    right: -74px;
+  }
+
+  .overline {
+    position: relative;
+    padding-left: 1px;
+    color: var(--color-action-soft);
+    font: 600 0.875rem / 1.25rem var(--font-pretendard);
+    letter-spacing: 0.34em;
+  }
+
+  h2 {
+    position: relative;
+    margin-top: 10px;
+    color: var(--color-bg);
+    font: var(--type-band);
+    letter-spacing: var(--tracking-heading);
+  }
+
+  .progress {
+    --track-height: 14px;
+
+    position: absolute;
+    inset: auto var(--band-padding) 44px;
+  }
+
+  .mascot,
+  .flag {
+    position: absolute;
+  }
+
+  .mascot {
+    right: 46px;
+    bottom: 10px;
+  }
+
+  .flag {
+    right: -2px;
+    bottom: 12px;
+  }
+
+  @media (min-width: 64rem) {
+    .band {
+      --band-padding: 40px;
+    }
+
+    .clock {
+      right: -58px;
+    }
+  }
+</style>

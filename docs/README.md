@@ -29,23 +29,23 @@
 
 여러 문서가 같은 값을 다룰 때가 있다. 정본을 여기서 정하고 나머지는 문서 이름과 절 이름으로 가리킨다.
 
-| 무엇                                                     | 정본                                                                                          | 가리키는 쪽                                                                        |
-| -------------------------------------------------------- | --------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------- |
-| 범위                                                     | `product/PRD.md`                                                                              | 저장소 `README.md`는 한 줄 소개만 적는다                                           |
-| 문구와 링크, 메타 태그                                   | `product/SPEC.md`                                                                             | PRD는 페이지가 무엇을 알리는지만 적는다                                            |
-| 제품에서 정할 것                                         | `product/PRD.md`의 미결 사항 절                                                               | 다른 문서와 저장소 `README.md`는 이름만 부른다                                     |
-| 기술에서 정할 것                                         | `design/ARCHITECTURE.md`의 정하지 않은 것 절                                                  | PRD의 미결 사항 절과 저장소 `README.md`는 이름만 부른다                            |
-| 페이지의 빈칸                                            | `release/RELEASE.md`의 페이지의 빈칸 절                                                       | SPEC은 빈칸을 대괄호 그대로 적는다                                                 |
-| 색과 글자의 값                                           | `ui/DESIGN.md`. 코드에 CSS 변수가 생기면 코드가 정본이고 문서는 쓰는 규칙만 남긴다            | SPEC                                                                               |
-| 보드의 크기와 본문 폭, 중단점                            | `ui/DESIGN.md`의 폭과 간격 절. 중단점은 정하기 전까지 ARCHITECTURE의 정하지 않은 것 절에 둔다 | SPEC과 RELEASE, ARCHITECTURE는 PC 판과 모바일 판이라고만 부른다                    |
-| 보드의 이름과 보드가 있는 곳                             | 이 문서의 docs 밖에 있는 정본 절                                                              | 다른 문서는 보드를 이름으로 부른다                                                 |
-| 클라이언트 자바스크립트를 넣지 않는 까닭과 확인하는 명령 | `design/ARCHITECTURE.md`의 자바스크립트 없이 읽힌다 절                                        | RELEASE와 룰, 스킬                                                                 |
-| git 훅과 CI가 도는 검사                                  | `design/ARCHITECTURE.md`의 저장소 구성 절                                                     | `CONTRIBUTING.md`는 검사가 돈다고만 적는다                                         |
-| 브랜치를 다루는 법                                       | `release/BRANCHING.md`                                                                        | `CONTRIBUTING.md`                                                                  |
-| 명령과 폴더 구조, 처음 까는 법                           | 저장소 `README.md`                                                                            | ARCHITECTURE는 도구를 고른 까닭을 적는다. `CONTRIBUTING.md`는 일하는 순서만 적는다 |
-| 누가 어디까지 했는가                                     | `product/PROGRESS.md`                                                                         | 다른 문서는 그 문서가 다루는 값이 코드에 있는지만 적는다                           |
-| 코드를 쓰는 법                                           | `.agents/rules/`의 룰                                                                         | ARCHITECTURE는 무엇을 왜 정했는지 적고 쓸 때 지킬 것은 룰에 맡긴다                 |
-| 에이전트 하네스를 고치는 법과 도구마다 읽는 것           | `.agents/README.md`                                                                           | `AGENTS.md`는 늘 지킬 것만, ARCHITECTURE는 그렇게 둔 까닭만 적는다                 |
+| 무엇                                                     | 정본                                                                        | 가리키는 쪽                                                                        |
+| -------------------------------------------------------- | --------------------------------------------------------------------------- | ---------------------------------------------------------------------------------- |
+| 범위                                                     | `product/PRD.md`                                                            | 저장소 `README.md`는 한 줄 소개만 적는다                                           |
+| 문구와 링크, 메타 태그                                   | `product/SPEC.md`                                                           | PRD는 페이지가 무엇을 알리는지만 적는다                                            |
+| 제품에서 정할 것                                         | `product/PRD.md`의 미결 사항 절                                             | 다른 문서와 저장소 `README.md`는 이름만 부른다                                     |
+| 기술에서 정할 것                                         | `design/ARCHITECTURE.md`의 정하지 않은 것 절                                | PRD의 미결 사항 절과 저장소 `README.md`는 이름만 부른다                            |
+| 페이지의 빈칸                                            | `release/RELEASE.md`의 페이지의 빈칸 절                                     | SPEC은 빈칸을 대괄호 그대로 적는다                                                 |
+| 색과 글자의 값                                           | `src/styles/global.css`의 CSS 변수. `ui/DESIGN.md`는 어디에 쓰는지를 적는다 | SPEC                                                                               |
+| 보드의 크기와 본문 폭, 중단점                            | `ui/DESIGN.md`의 폭과 간격 절                                               | SPEC과 RELEASE, ARCHITECTURE는 PC 판과 모바일 판이라고만 부른다                    |
+| 보드의 이름과 보드가 있는 곳                             | 이 문서의 docs 밖에 있는 정본 절                                            | 다른 문서는 보드를 이름으로 부른다                                                 |
+| 클라이언트 자바스크립트를 넣지 않는 까닭과 확인하는 명령 | `design/ARCHITECTURE.md`의 자바스크립트 없이 읽힌다 절                      | RELEASE와 룰, 스킬                                                                 |
+| git 훅과 CI가 도는 검사                                  | `design/ARCHITECTURE.md`의 저장소 구성 절                                   | `CONTRIBUTING.md`는 검사가 돈다고만 적는다                                         |
+| 브랜치를 다루는 법                                       | `release/BRANCHING.md`                                                      | `CONTRIBUTING.md`                                                                  |
+| 명령과 폴더 구조, 처음 까는 법                           | 저장소 `README.md`                                                          | ARCHITECTURE는 도구를 고른 까닭을 적는다. `CONTRIBUTING.md`는 일하는 순서만 적는다 |
+| 누가 어디까지 했는가                                     | `product/PROGRESS.md`                                                       | 다른 문서는 그 문서가 다루는 값이 코드에 있는지만 적는다                           |
+| 코드를 쓰는 법                                           | `.agents/rules/`의 룰                                                       | ARCHITECTURE는 무엇을 왜 정했는지 적고 쓸 때 지킬 것은 룰에 맡긴다                 |
+| 에이전트 하네스를 고치는 법과 도구마다 읽는 것           | `.agents/README.md`                                                         | `AGENTS.md`는 늘 지킬 것만, ARCHITECTURE는 그렇게 둔 까닭만 적는다                 |
 
 ## docs 밖에 있는 정본
 

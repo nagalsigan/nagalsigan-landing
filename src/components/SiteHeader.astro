@@ -1,0 +1,45 @@
+---
+import Logo from '../assets/brand/logo.svg';
+---
+
+<header class="header">
+  <div class="container row">
+    <p class="name">
+      <Logo aria-hidden="true" />
+      나갈시간
+    </p>
+    {/* 개인정보처리방침 페이지가 아직 없어 링크를 걸지 않았다 */}
+    <span class="policy">개인정보처리방침</span>
+  </div>
+</header>
+
+<style>
+  .header {
+    position: absolute;
+    inset: 0 0 auto;
+    z-index: 1;
+    padding-top: 1rem;
+  }
+
+  .row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    min-height: var(--touch-target);
+  }
+
+  .name {
+    display: flex;
+    align-items: center;
+    gap: 0.625rem;
+    color: var(--color-bg);
+    font: var(--type-name);
+    letter-spacing: var(--tracking-title);
+  }
+
+  .policy {
+    color: var(--color-action-soft);
+    font: var(--type-label);
+  }
+</style>

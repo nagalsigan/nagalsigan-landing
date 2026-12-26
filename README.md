@@ -39,6 +39,9 @@ pnpm dev         # 개발 서버
 
 ```
 src/pages/           라우트. 파일 하나가 페이지 하나다
+src/layouts/         페이지를 감싸는 레이아웃
+src/components/      페이지의 구역과 구역이 함께 쓰는 컴포넌트
+src/styles/          전역 CSS와 CSS 변수
 src/assets/          페이지에 넣는 그림과 글꼴
 public/              그대로 내보내는 파일. 파비콘과 OG 이미지
 docs/                기준 문서. 범위와 문구, 구성, 색과 글자의 값, 내보내기, 브랜치

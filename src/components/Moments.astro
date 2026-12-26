@@ -1,0 +1,68 @@
+---
+import MascotBus from '../assets/mascot/bus.svg';
+import MascotTrain from '../assets/mascot/train.svg';
+import MascotWalk from '../assets/mascot/walk.svg';
+import MomentCard from './MomentCard.astro';
+import SectionHeading from './SectionHeading.astro';
+---
+
+<section class="container moments" aria-labelledby="moments-title">
+  <SectionHeading
+    id="moments-title"
+    title="가는 길의 세 순간"
+    description="지도를 들여다보지 않아도 돼요. 그때그때 할 일만 알려드려요."
+  />
+  <ul class="cards" role="list">
+    <MomentCard
+      title="나갈 시간"
+      description="버스 도착에 맞춰 집에서 나갈 시각을 알려드려요."
+      bubble="5분 뒤에 나가세요"
+      bubbleAlign="start"
+      filled={0.62}
+      mascotOffset={58}
+      mascotBottom={34.92}
+    >
+      <MascotWalk />
+    </MomentCard>
+    <MomentCard
+      title="탈 차"
+      description="어느 버스와 열차를 탈지 골라드려요. 걷는 쪽이 더 빠르면 걷기를 권해요."
+      bubble="버스가 2분 뒤에 와요"
+      bubbleAlign="center"
+      filled={1.5}
+      mascotOffset={70}
+      mascotBottom={34.37}
+    >
+      <MascotBus />
+    </MomentCard>
+    <MomentCard
+      title="내릴 역"
+      description="갈아탈 버스 시각에 맞춰 어느 역에서 내릴지 알려드려요."
+      bubble="다음 역에서 내리세요"
+      bubbleAlign="end"
+      filled={2.12}
+      mascotOffset={68}
+      mascotBottom={35.58}
+    >
+      <MascotTrain />
+    </MomentCard>
+  </ul>
+</section>
+
+<style>
+  .moments {
+    padding-top: var(--section-space);
+  }
+
+  .cards {
+    display: grid;
+    gap: 20px;
+    margin-top: 2.25rem;
+  }
+
+  @media (min-width: 64rem) {
+    .cards {
+      grid-template-columns: repeat(3, 1fr);
+    }
+  }
+</style>

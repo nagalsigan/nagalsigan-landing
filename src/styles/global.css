@@ -1,0 +1,98 @@
+:root {
+  --color-brand: #017655;
+  --color-brand-deep: #01644a;
+  --color-progress: #34d399;
+  --color-action: #047857;
+  --color-action-soft: #e3f2ec;
+  --color-bg: #ffffff;
+  --color-surface: #f4f5f7;
+  --color-divider: #e7e9ed;
+  --color-text: #14161c;
+  --color-text-secondary: #5b6270;
+
+  --color-lock-bg: #0e1014;
+  --color-lock-card: #1e212a;
+  --color-lock-track: #3d4250;
+  --color-lock-text: #f1f2f5;
+  --color-lock-text-secondary: #a3a9b6;
+
+  --type-display: 700 2.5rem / 1.18 var(--font-pretendard);
+  --type-heading: 700 1.75rem / 1.25 var(--font-pretendard);
+  --type-band: 700 1.75rem / 1.2 var(--font-pretendard);
+  --type-title: 700 1.25rem / 1.4 var(--font-pretendard);
+  --type-lead: 400 1.0625rem / 1.6 var(--font-pretendard);
+  --type-body: 400 1.0625rem / 1.6 var(--font-pretendard);
+  --type-small: 400 0.9375rem / 1.6 var(--font-pretendard);
+  --type-caption: 400 0.875rem / 1.375rem var(--font-pretendard);
+  --type-name: 700 1.1875rem / 1.5rem var(--font-pretendard);
+  --type-button: 700 1.0625rem / 1.25rem var(--font-pretendard);
+  --type-bubble: 700 1rem / 1.1875rem var(--font-pretendard);
+  --type-label: 600 0.9375rem / 1.125rem var(--font-pretendard);
+
+  --tracking-display: -0.03em;
+  --tracking-heading: -0.02em;
+  --tracking-title: -0.01em;
+
+  --content-width: 35rem;
+  --gutter: 1.5rem;
+  --section-space: 4rem;
+  --radius-pill: 999px;
+  --touch-target: 2.75rem;
+}
+
+@media (min-width: 64rem) {
+  :root {
+    --type-display: 700 4rem / 1.18 var(--font-pretendard);
+    --type-heading: 700 2.5rem / 1.25 var(--font-pretendard);
+    --type-band: 700 2.75rem / 1.2 var(--font-pretendard);
+    --type-lead: 400 1.1875rem / 1.6 var(--font-pretendard);
+
+    --content-width: 67rem;
+    --section-space: 6rem;
+  }
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body,
+h1,
+h2,
+h3,
+p,
+ol,
+ul {
+  margin: 0;
+  padding: 0;
+}
+
+ol,
+ul {
+  list-style: none;
+}
+
+img,
+svg {
+  display: block;
+}
+
+body {
+  background: var(--color-bg);
+  color: var(--color-text);
+  font: var(--type-body);
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+.container {
+  max-width: calc(var(--content-width) + 2 * var(--gutter));
+  margin-inline: auto;
+  padding-inline: var(--gutter);
+}

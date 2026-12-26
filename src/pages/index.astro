@@ -1,20 +1,22 @@
 ---
-const title = '나갈시간';
-const description = '출퇴근길을 등록해 두면 지금 할 일을 한 문장으로 알려주는 앱';
+import ArrivalBand from '../components/ArrivalBand.astro';
+import Hero from '../components/Hero.astro';
+import HowTo from '../components/HowTo.astro';
+import LockScreen from '../components/LockScreen.astro';
+import Moments from '../components/Moments.astro';
+import SiteFooter from '../components/SiteFooter.astro';
+import SiteHeader from '../components/SiteHeader.astro';
+import BaseLayout from '../layouts/BaseLayout.astro';
 ---
 
-<!doctype html>
-<html lang="ko">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="description" content={description} />
-    <title>{title}</title>
-  </head>
-  <body>
-    <main>
-      <h1>{title}</h1>
-      <p>{description}</p>
-    </main>
-  </body>
-</html>
+<BaseLayout title="나갈시간" description="버스와 지하철을 이어서 언제 나가고 어디서 내릴지 알려드려요.">
+  <SiteHeader />
+  <main>
+    <Hero />
+    <Moments />
+    <LockScreen />
+    <HowTo />
+    <ArrivalBand />
+  </main>
+  <SiteFooter />
+</BaseLayout>
