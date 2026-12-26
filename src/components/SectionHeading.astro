@@ -1,0 +1,25 @@
+---
+interface Props {
+  id: string;
+  title: string;
+  description?: string;
+}
+
+const { id, title, description } = Astro.props;
+---
+
+<h2 id={id}>{title}</h2>
+{description && <p>{description}</p>}
+
+<style>
+  h2 {
+    font: var(--type-heading);
+    letter-spacing: var(--tracking-heading);
+  }
+
+  p {
+    margin-top: 0.75rem;
+    color: var(--color-text-secondary);
+    font: var(--type-body);
+  }
+</style>

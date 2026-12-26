@@ -1,0 +1,38 @@
+---
+interface Props {
+  segments: number;
+  /** 채운 칸의 수. 1.5면 첫 칸을 다 채우고 둘째 칸을 반 채운다 */
+  filled: number;
+}
+
+const { segments, filled } = Astro.props;
+const fillRatios = Array.from({ length: segments }, (_, index) => Math.min(Math.max(filled - index, 0), 1));
+---
+
+<div class="track" aria-hidden="true">
+  {fillRatios.map((ratio) => (
+    <span class="segment">{ratio > 0 && <span class="fill" style={`width: ${ratio * 100}%`} />}</span>
+  ))}
+</div>
+
+<style>
+  .track {
+    display: flex;
+    gap: var(--track-gap, 6px);
+  }
+
+  .segment {
+    flex: 1;
+    height: var(--track-height, 12px);
+    overflow: hidden;
+    border-radius: var(--radius-pill);
+    background: var(--track-empty, var(--color-brand-deep));
+  }
+
+  .fill {
+    display: block;
+    height: 100%;
+    border-radius: var(--radius-pill);
+    background: var(--color-progress);
+  }
+</style>

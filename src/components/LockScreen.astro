@@ -1,0 +1,148 @@
+---
+import AppIcon from '../assets/brand/app-icon.svg';
+import Flag from '../assets/illustrations/flag-on-dark.svg';
+import MascotTrain from '../assets/mascot/train-on-dark.svg';
+import ProgressTrack from './ProgressTrack.astro';
+import SectionHeading from './SectionHeading.astro';
+
+const lockScreenText =
+  '잠금화면에 뜬 나갈시간 카드. 11월 18일 수요일 8시 53분. 암사역에서 내리세요. 다음 역이에요. 3324가 9시 3분에 와요. 회사 도착 9시 15분.';
+---
+
+<section class="container lock" aria-labelledby="lock-title">
+  <div>
+    <SectionHeading
+      id="lock-title"
+      title="잠금화면에서 바로"
+      description="앱을 열지 않아도 다음 할 일이 잠금화면에 떠요. 캐릭터가 가는 길 어디쯤인지 보여줘요."
+    />
+  </div>
+  <div class="screen" role="img" aria-label={lockScreenText}>
+    <p class="date">11월 18일 수요일</p>
+    <p class="clock">8:53</p>
+    <div class="card">
+      <div class="meta">
+        <p class="app">
+          <AppIcon width="18" height="18" />
+          나갈시간
+        </p>
+        <p>회사 도착 9:15</p>
+      </div>
+      <p class="message">
+        <span class="station">암사역</span>에서 내리세요
+      </p>
+      <p class="reason">다음 역이에요. 3324가 9시 3분에 와요</p>
+      <div class="progress">
+        <div class="flag">
+          <Flag />
+        </div>
+        <div class="mascot">
+          <MascotTrain />
+        </div>
+        <ProgressTrack segments={4} filled={2.7} />
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+  .lock {
+    display: grid;
+    gap: 2rem;
+    padding-top: var(--section-space);
+  }
+
+  .screen {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 44px 20px 24px;
+    border-radius: 32px;
+    background: var(--color-lock-bg);
+    color: var(--color-lock-text-secondary);
+  }
+
+  .date {
+    font: 600 1.0625rem / 1.25rem var(--font-pretendard);
+  }
+
+  .clock {
+    margin-top: 4px;
+    color: var(--color-lock-text);
+    font: 600 min(4.75rem, 30vw) / 1 var(--font-pretendard);
+    letter-spacing: var(--tracking-heading);
+  }
+
+  .card {
+    width: 100%;
+    max-width: 366px;
+    margin-top: 48px;
+    padding: 14px 16px;
+    border-radius: 24px;
+    background: var(--color-lock-card);
+  }
+
+  .meta {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    column-gap: 12px;
+    font: 400 0.8125rem / 1.125rem var(--font-pretendard);
+  }
+
+  .app {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-weight: 600;
+  }
+
+  .message {
+    margin-top: 8px;
+    color: var(--color-lock-text);
+    font: 700 1.25rem / 1.5rem var(--font-pretendard);
+    letter-spacing: var(--tracking-title);
+  }
+
+  .station {
+    color: var(--color-progress);
+  }
+
+  .reason {
+    margin-top: 2px;
+    font: 400 0.9375rem / 1.25rem var(--font-pretendard);
+  }
+
+  .progress {
+    --track-gap: 4px;
+    --track-height: 8px;
+    --track-empty: var(--color-lock-track);
+
+    position: relative;
+    margin-top: 6px;
+    padding-top: 42px;
+  }
+
+  .flag,
+  .mascot {
+    position: absolute;
+    bottom: 7px;
+  }
+
+  .flag {
+    right: -2px;
+  }
+
+  .mascot {
+    left: calc((100% - 12px) / 4 * 2.7 + 8px - 27px);
+  }
+
+  @media (min-width: 64rem) {
+    .lock {
+      grid-template-columns: 1fr minmax(0, 528px);
+      gap: 56px;
+      align-items: center;
+    }
+  }
+</style>
