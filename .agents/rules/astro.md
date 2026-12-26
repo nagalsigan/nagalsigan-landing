@@ -44,9 +44,8 @@ Astro는 메이저마다 API와 기본값이 바뀐다. 기억으로 쓰지 않�
 ## 글꼴
 
 - `astro.config.mjs`의 `fonts`에 이름과 `cssVariable`, 공급자를 적고 레이아웃의 `<head>`에 `astro:assets`의 `<Font cssVariable="..." />`를 둔다. CSS에서는 그 변수를 `font-family`에 쓴다
-- 바깥 CDN의 글꼴 스타일시트를 `<link>`로 걸지 않는다. 글꼴 파일은 Fonts API가 빌드할 때 받아 `dist`에 넣는다
-- 기본값은 굵기 400 하나와 `latin` 서브셋, `normal`과 `italic`이다. `weights`에 `docs/ui/DESIGN.md`의 글자 절에 있는 굵기를 적고 `styles`는 `['normal']`로 줄인다
-- 공급자는 `docs/design/ARCHITECTURE.md`의 정하지 않은 것 절에 있다. 정해지기 전에 넣어야 하면 묻는다. `fontProviders`에 `local()`과 `fontsource()`, `npm()` 같은 것이 있다. 고른 뒤에는 빌드한 페이지에서 한글이 그 글꼴로 그려지는지 확인한다
+- 바깥 CDN의 글꼴 스타일시트를 `<link>`로 걸지 않는다. 글꼴 파일은 `src/assets/fonts`에 두고 Fonts API가 빌드할 때 `dist`에 넣는다
+- 공급자는 `fontProviders.local()`이다. 굵기를 더하면 파일을 넣고 `options.variants`에 한 줄을 더한다. 글꼴 파일은 자주 쓰는 한글만 담은 서브셋이라 드문 글자를 새로 쓰면 빌드한 페이지에서 그 글꼴로 그려지는지 확인한다
 
 ## 메타 태그
 
